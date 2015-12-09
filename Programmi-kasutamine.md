@@ -1,0 +1,1 @@
+Programmi sisestatakse takseerkirjelduse andmed. Igale reale puistuelement. 
